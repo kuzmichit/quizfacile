@@ -1,8 +1,7 @@
 import React, { useState, useEffect} from "react";
+import Question from '../Question/Question.js';
 
-import {Question} from 'Question';
-
-import './ListQuestions.css'
+//import './ListQuestions.css'
 
 export const ListQuestions = (props) => {
 
@@ -15,12 +14,11 @@ export const ListQuestions = (props) => {
 
     const list = questions.map((item, i) => {
       return (
-        <ItemQuestion
+        <Question
         key={i}
-        className='item'
         text={item.text}
-        id= {i}
-        onDeleteClick={ onDeleteClick} />
+        category={item.category}
+        id= {i}/>
         )
     } )
 

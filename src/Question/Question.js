@@ -1,10 +1,10 @@
-import React, { useState, useEffect} from "react";
+import React, { useState, useEffect } from "react";
 
-//import './question.css'
+import './question.css'
 
-export const Question = (props) => {
+const Question = (props) => {
   let disabled = false;
-  const { text, id } = props;
+  const {question, category}  = props;
   /*const [changing, setChanging] = useState(false);
   const [inputValue, setInputValue] = useState(text);*/
 
@@ -14,9 +14,9 @@ export const Question = (props) => {
     return (
       <li
         className='item'>
-        <p className= 'question'>{text}</p>
+        <p className= 'question'>{question}</p>
         <div className='btns'>
-        /*<button
+        <button
         disabled={disabled}
        // onClick={ }>
        >V</button>
@@ -32,3 +32,4 @@ export const Question = (props) => {
   const item = createItem();
   return item;
 }
+export default Question

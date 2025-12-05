@@ -1,7 +1,9 @@
 
 import React from "react";
-import {Question} from 'Question';
+import {ListQuestions} from './ListQuestions/ListQuestions.js';
+import repositoryUseCase from './Repository/repositoryUseCase.js';
 
+const data = repositoryUseCase.get();
 class App extends React.Component {
   render() {
     const name = 'Kuzia';
@@ -10,7 +12,8 @@ class App extends React.Component {
         <h1>
           Hello {name}
         </h1>
-        <Question/>
+        <ListQuestions
+        questions = {data}/>
       </>
     );
   }
