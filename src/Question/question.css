@@ -1,3 +1,40 @@
 .item {
-  border: 1px solid blue;
+	display: flex;
+	flex-direction: row;
+	width: 100%;
+  border: 1px solid black;
+}
+
+.image-block {
+	padding: 10px;
+	border: 1px solid green;
+}
+
+.image-block img {
+	width: 100px;
+	height: 85%;
+	object-fit: cover;
+}
+
+.question {
+	flex-grow: 1;
+	align-items: start;
+	padding: 10px;
+	margin: 0;
+	border: 1px solid blue;
+}
+
+.buttons-block {
+	align-items: end;
+	padding: 10px;
+	border: 1px solid red;
+}
+
+.button {
+	margin: 5px;
+	padding: 12px 20px;
+	border-radius: 5px;
+	cursor: pointer;
+	font-size: 24px;
+	background-color: white;
 }
