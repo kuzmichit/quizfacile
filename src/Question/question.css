@@ -18,7 +18,6 @@
 
 .question {
 	flex-grow: 1;
-	align-items: start;
 	padding: 10px;
 	margin: 0;
 	border: 1px solid blue;
