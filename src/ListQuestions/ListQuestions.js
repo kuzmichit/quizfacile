@@ -24,11 +24,11 @@ export const ListQuestions = (props) => {
 
     return list;
 }
-  const ListTodo = createList();
+  const ListQuestions = createList();
 
   return (
     <ul>
-  {ListTodo}
+  {ListQuestions}
   </ul>
   )
 }

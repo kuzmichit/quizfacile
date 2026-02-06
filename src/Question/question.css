@@ -24,16 +24,23 @@
 }
 
 .buttons-block {
-	align-items: end;
-	padding: 10px;
+	padding:  0 10px;
 	border: 1px solid red;
 }
 
 .button {
-	margin: 5px;
+  display: block;
+	margin: 10px auto;
 	padding: 12px 20px;
 	border-radius: 5px;
 	cursor: pointer;
 	font-size: 24px;
 	background-color: white;
+}
+
+.changed {
+  background-color: lightblue;
+  opacity: 1;
+  color: #000;
+  border-color: black;
 }
