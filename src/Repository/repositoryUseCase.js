@@ -4,6 +4,7 @@ const repositoryUseCase = {
   get: () => {
     const currentData = Object.assign({}, data);
     return currentData;
+    console.log('repositoryUseCase', data)
   }
 }
 

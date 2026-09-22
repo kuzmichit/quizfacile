@@ -9,7 +9,9 @@ export const ListQuestions = (props) => {
   const [inputValue, setInputValue] = useState(' ');
   
   const { questions } = props;
-
+  for (var prop in props.questions) {
+  
+  console.log(prop, '======')}
   const createList = () => {
 
     const list = questions.map((item, i) => {
@@ -24,11 +26,15 @@ export const ListQuestions = (props) => {
 
     return list;
 }
-  const ListQuestions = createList();
+
+//  const ListQuestions = createList();
 
   return (
     <ul>
-  {ListQuestions}
+    
+  {
+  //ListQuestions
+  }
   </ul>
   )
 }
