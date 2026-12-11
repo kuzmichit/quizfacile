@@ -3,9 +3,6 @@ import {ListQuestions} from './ListQuestions/ListQuestions.js';
 import repositoryUseCase from './Repository/repositoryUseCase.js';
 import Question from "./Question/Question.js";
 
-import './reset.css';
-import './index.css';
-
 const data = repositoryUseCase.get();
 
 class App extends React.Component {

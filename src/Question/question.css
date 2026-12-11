@@ -1,5 +1,6 @@
 .item{
   width: 100%;
+	margin: 10px auto;
   border-left: 1px solid black;
   border-right: 1px solid black;
 }
@@ -8,11 +9,17 @@
   display: flex;
   width: 100%;
   align-items: start;
+	padding: 10px 5px;
   border-bottom: 1px solid black;
 }
 
 .number {
+	margin-right: 10px;
   border: 1px solid greenyellow;
+}
+
+.category {
+	text-align: center;
 }
 
 .question__block {

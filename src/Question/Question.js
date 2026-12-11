@@ -26,8 +26,8 @@ const Question = (props) => {
        id = {id}
         className='item'>
         <div className='title'>
-          <p className='number'>1</p>
-          <p className='category'>{category}</p>
+          <h3 className='number'>1</h3>
+          <h3 className='category'>{category}</h3>
         </div>
         <section className='question__block'>
 				<div className="image-block">
