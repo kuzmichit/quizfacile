@@ -4,9 +4,7 @@ import './question.css'
 
 const Question = (props) => {
   let disabled = false;
-  const { key, question, category, id } = props.question;
-  // const question  = "props.question";
-  // const category  = "props.category";
+  const { question, category, id } = props;
   const [btnVeroChanged, setBtnVeroChanged] = useState(false);
   const [btnFalsoChanged, setBtnFalsoChanged] = useState(false);
   const [changed, setChenged] = useState('none');
@@ -26,10 +24,14 @@ const Question = (props) => {
     return (
       <li
        id = {id}
-       key = {key}
         className='item'>
+        <div className='title'>
+          <p className='number'>1</p>
+          <p className='category'>{category}</p>
+        </div>
+        <section className='question__block'>
 				<div className="image-block">
-				<div><img src="#" alt={category} /></div>
+				<div><img src="https://quizfacile.altervista.org/images/segnali/p11100.gif" alt={category} /></div>
 				<div><span>{category}</span></div>
 				</div>
         <p className= 'question'>{question}</p>
@@ -47,7 +49,7 @@ const Question = (props) => {
         onClick={onButtonFalsoClick}
         > F </button>
         </div>
-        
+        </section>
       </li>
     );
   };

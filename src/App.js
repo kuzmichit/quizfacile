@@ -7,23 +7,20 @@ import './reset.css';
 import './index.css';
 
 const data = repositoryUseCase.get();
-console.log(repositoryUseCase.get().toString);
+
 class App extends React.Component {
   
   render() {
-    const name = 'Kuzia';
+    const name = 'Kuzia'; 
     const  tmp = repositoryUseCase.get()
     return (
-      <>
+      <div className='wrapper'>
         <h1>
 					Hello {name}
         </h1>
-				{/*<ul className="wrapper">
-					<Question question={data[0]}
-				/></ul>*/}
-        { <ListQuestions
-        questions = {data}/>}
-      </>
+        <ListQuestions
+        questions = {data}/>
+      </div>
     );
   }
 }

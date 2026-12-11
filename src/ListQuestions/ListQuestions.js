@@ -1,5 +1,6 @@
-import React, { useState, useEffect} from "react";
+import React, { useState, useEffect } from "react";
 import Question from '../Question/Question.js';
+import './list-questions.css'
 
 //import './ListQuestions.css'
 
@@ -7,33 +8,29 @@ export const ListQuestions = (props) => {
 
   const [changing, setChanging] = useState(false);
   const [inputValue, setInputValue] = useState(' ');
-  
+
   const { questions } = props;
-  for (var prop in props.questions) {
-  
-  console.log(prop, '======')}
   const createList = () => {
 
     const list = questions.map((item, i) => {
       return (
         <Question
         key={i}
-        text={item.text}
-        category={item.category}
+        question={item.question}
+        category={item.imageCategory}
         id= {i}/>
-        )
-    } )
+      )
+    })
 
     return list;
-}
+  }
 
-//  const ListQuestions = createList();
+  const ListQuestions = createList();
 
   return (
     <ul>
-    
   {
-  //ListQuestions
+  ListQuestions
   }
   </ul>
   )

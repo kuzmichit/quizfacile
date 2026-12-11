@@ -1,10 +1,11 @@
 import data from './repository.js';
 
 const repositoryUseCase = {
-  get: () => {
-    const currentData = Object.assign({}, data);
+    get: () => {
+    const currentData = structuredClone(data);
+    //= [...data];
+    
     return currentData;
-    console.log('repositoryUseCase', data)
   }
 }
 
