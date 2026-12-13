@@ -1,8 +1,8 @@
-# React Template
+## React Template
 
-This is a React project template using webpack for Spck for NodeJS. This project template was made with the help of `createapp.dev`.
+This is a React project template using webpack for Spck for NodeJS. This project template was made with the help of 
 
-## Building and Running
+# Building and Running
 
 Pressing the ▶ button will call the command `build` in `package.json`.  If `dist/bundle.js` file does not exist, it indicates this may be the first run and `install-dep` in `package.json` will be called. The `spck.config.json` file controls which command to call when pressing ▶ (which can be modified in **Run Settings**).
 

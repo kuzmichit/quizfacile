@@ -44,7 +44,8 @@ figure,
 figcaption,
 blockquote,
 dl,
-dd {
+dd,
+* {
     margin: 0;
     padding: 0;
 }

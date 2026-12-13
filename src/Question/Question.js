@@ -32,7 +32,7 @@ const Question = (props) => {
         <section className='question__block'>
 				<div className="image-block">
 				<div><img src="https://quizfacile.altervista.org/images/segnali/p11100.gif" alt={category} /></div>
-				<div><span>{category}</span></div>
+				<div></div>
 				</div>
         <p className= 'question'>{question}</p>
         <div className='buttons-block'>

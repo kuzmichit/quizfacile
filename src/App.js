@@ -13,7 +13,7 @@ class App extends React.Component {
     return (
       <div className='wrapper'>
         <h1>
-					Hello {name}
+					User {name}
         </h1>
         <ListQuestions
         questions = {data}/>
