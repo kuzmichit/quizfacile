@@ -1,7 +1,7 @@
 import React from "react";
-import {ListQuestions} from './ListQuestions/ListQuestions.js';
+import {ListQuestions} from './components/ListQuestions/ListQuestions.js';
 import repositoryUseCase from './Repository/repositoryUseCase.js';
-import Question from "./Question/Question.js";
+import Question from "./components/Question/Question.js";
 
 const data = repositoryUseCase.get();
 
