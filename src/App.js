@@ -4,7 +4,7 @@ import {ListQuestions} from './components/ListQuestions/ListQuestions.js';
 import Question from "./components/Question/Question.js";
 import Quiz from "./components/Quiz/Quiz.js";
 
-// const data = repositoryUseCase.get();
+const data = repositoryUseCase.get();
 
 class App extends React.Component {
   
@@ -17,9 +17,7 @@ class App extends React.Component {
         <h2>
 					User {name}
         </h2>
-				<Quiz/>
-        {/* <ListQuestions
-        questions = {data}/> */}
+				<Quiz data={data}/>
       </div>
     );
   }
