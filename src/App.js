@@ -12,13 +12,13 @@ class App extends React.Component {
     const name = 'Kuzia'; 
     const  tmp = repositoryUseCase.get()
     return (
-      <div className='wrapper'>
-
-        <h2>
-					User {name}
-        </h2>
+		<>
+		  {/* <Header /> */}
+      <main>
 				<Quiz data={data}/>
-      </div>
+      </main>
+			{/* <Footer /> */}
+		</>
     );
   }
 }

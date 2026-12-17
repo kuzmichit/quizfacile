@@ -1,15 +1,15 @@
 import React from "react";
 import {ListQuestions} from '../ListQuestions/ListQuestions.js';
+import User from '../User_data/User.js';
 
 const Quiz =  (props) => {
 // ({ /* onFinish */ }) => {
-
-	  const name = 'Kuzia'; 
-		const { data } = props;
+	const { data } = props;
 
     return (
       <div className='wrapper'>
-         <ListQuestions
+				<User/>
+        <ListQuestions
         questions = {data}/>
       </div>
     );
